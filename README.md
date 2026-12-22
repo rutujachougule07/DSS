@@ -1,6 +1,6 @@
 # Northstar School Workspace
 
-A fresh React and TypeScript foundation for a modular school management system. The current implementation includes a responsive blue, navy, red, and purple theme; a dashboard with school metrics, upcoming activity, and workspace shortcuts; category-grouped module navigation; and workspace outlines for all 21 requested modules.
+A fresh React and TypeScript foundation for a modular school management system. The current implementation includes a responsive blue, navy, red, and purple theme; a dashboard with school metrics, upcoming activity, and workspace shortcuts; tab-style navigation for all 21 modules; and workspace outlines.
 
 ## Development
 
@@ -15,6 +15,10 @@ npm run dev
 npm run build
 npm run lint
 ```
+
+## Vercel deployment
+
+The root `vercel.json` configures Vercel to run `npm run build`, publish the Vite `dist` directory, and serve the SPA entry point for client-side routes.
 
 ## Current scope
 
