@@ -1,7 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { AppShell } from './components/layout/AppShell'
 import { HomePage } from './features/dashboard/HomePage'
-import { ModuleDirectory } from './features/modules/ModuleDirectory'
 import { ModulePage } from './features/modules/ModulePage'
 
 function App() {
